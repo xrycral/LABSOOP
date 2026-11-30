@@ -1,0 +1,14 @@
+{
+  "name": "lab6-project",
+  "version": "1.0.0",
+  "description": "Lab6: three independent programs exchanging messages",
+  "scripts": {
+    "start": "electron lab6 --ozone-platform=x11",
+    "object2": "electron object2 --ozone-platform=x11",
+    "object3": "electron object3 --ozone-platform=x11"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^45.0.0"
+  }
+}
